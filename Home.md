@@ -5,4 +5,24 @@ In this assignment, I have created Login page with validation and Register page.
 
 Login Page:
 
-![](https://www.dropbox.com/s/k39vwk5gd28eoen/Screenshot%202017-02-01%2023.29.13.png?dl=0)
+![](https://github.com/SruthiGelivi/ASE-LabAssignment2/blob/master/Login.png)
+
+
+Register Page:
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment2/blob/master/Register.png)
+
+Local Storage:
+![](https://github.com/SruthiGelivi/ASE-LabAssignment2/blob/master/Localstorage.png)
+
+Autocomplete feature:
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment2/blob/master/source_autocomplete.png)
+
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment2/blob/master/Destination_autocomplete.png)
+
+
+Home page:
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment2/blob/master/homepage.png)
